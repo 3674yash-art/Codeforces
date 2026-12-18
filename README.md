@@ -46,8 +46,8 @@ Codeforces-Solutions/
 
 ## 🔗 Profile
 
-- **Codeforces:** [My Codeforces Profile](YOUR_CODEFORCES_PROFILE_LINK)
-- **GitHub:** [My GitHub Profile](YOUR_GITHUB_PROFILE_LINK)
+- **Codeforces:** [My Codeforces Profile](https://codeforces.com/profile/3674yash?graphType=all)
+- **GitHub:** [My GitHub Profile](https://github.com/3674yash-art)
 
 ## 📈 Progress
 
