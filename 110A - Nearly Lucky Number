@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String n = sc.next();
+        int count =0;
+        for(int i ; i <(n.length());i++){
+            if(n[i]== 4 or n[i]==7){
+                continue;
+            }
+            else{
+                count=1;
+                break;
+            }
+        }
+        
+        if(count==0){
+            Syestem.out.println("Yes")
+        }
+        else{
+            Syestem.out.println("No")
+        }
+        sc.close();
+    }
+}
