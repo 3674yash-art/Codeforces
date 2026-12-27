@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int i = 0;
+        int max =0;
+        int allmax = 0;
+        
+        while(i<n){
+            int exit = sc.nextInt();
+            int enter = sc.nextInt();
+            max -= exit;
+            max += enter;
+            if (max > allmax){
+                allmax = max;
+            }
+            i++;
+        }
+        
+        System.out.println(allmax);
+        
+        sc.close();
+    }
+}
