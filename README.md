@@ -22,15 +22,15 @@ This repository contains my solutions to programming problems from [Codeforces](
 Codeforces-Solutions/
 │
 ├── 800/
-│   ├── Problem_A.cpp
-│   └── Problem_B.cpp
+│   ├── Problem_A.java
+│   └── Problem_B.java
 │
 ├── 900/
-│   ├── Problem_A.cpp
-│   └── Problem_B.cpp
+│   ├── Problem_A.java
+│   └── Problem_B.java
 │
 ├── 1000/
-│   └── Problem_A.cpp
+│   └── Problem_A.java
 │
 └── README.md
 ```
